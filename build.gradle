@@ -20,6 +20,7 @@ dependencies {
     mappings "net.fabricmc:intermediary:${project.minecraft_version}:v2"
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
     // Add the matching Fabric API artifact/version for Minecraft ${project.minecraft_version}
+modImplementation "net.fabricmc.fabric-api:fabric-api:0.141.3+1.21.11"
 }
 
 processResources {
